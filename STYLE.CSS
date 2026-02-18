@@ -1,0 +1,190 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    
+    }
+
+    .caixa-video {
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: -1; 
+    }
+    
+    video {
+        position: fixed; /* Fixa o vídeo na tela */
+        top: 0;
+        left: 0; /* Alinha ao topo e à esquerda */
+        width: 100vw; /* Faz o vídeo ocupar toda a largura da tela */
+        height: 100vh; /* Faz o vídeo ocupar toda a altura da tela */
+        object-fit: cover; /* Garante que o vídeo cubra toda a área sem distorcer */
+        z-index: -1; /* Mantém o vídeo no fundo */
+    }
+
+.caixa-mae{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 100px;
+    height:  100vh; 
+    font-size: 20px;
+    color: aliceblue;
+} 
+   
+.logo{
+width: 200px;
+
+}
+
+button{
+ color: white;
+ background-color: crimson;
+ border-radius: 6px;
+ border: none;
+ height:50px;
+ width: 200px;
+ cursor: pointer;
+ transition: background-color 0.3s;
+ font-weight: bold;
+ margin-top: 40px;
+}
+
+.mario-luidy{
+height: 500px;
+}
+
+.caixa-principal{
+    width: 50%;
+}
+
+.mascara{
+    height: 100vh;
+    width: 100vw;
+background:linear-gradient(109deg, rgba(10, 12, 16, 0.99) 15%, rgba(10, 12, 16, 0.7) 50%, rgba(10, 12, 16, 0.99) 85%);
+position: fixed;
+top: 0;
+
+}
+
+ .link-whattsap img{
+  height: 80px;  
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+ }
+
+ .inicio{
+display: flex;
+align-items: center;
+margin: 30px;
+gap: 40px;
+cursor: pointer;
+ }
+
+
+.inicio img{
+height: 60px;
+}
+
+ .inicio{
+color: white;
+font-size: 20px;
+ }  
+.inicio a:hover{
+    color: crimson;
+    font-size: 20px;
+    transition:0,8s ease-in-out ;
+}
+.meu-botao:hover {
+    background-color: #45a049;
+    font-size: 15px;
+    transition:0,5s ease-in-out ;
+}
+.FORMULARIO-FALE-CONOSCO{
+    background-color: white;
+    display: flex;
+flex-direction: column;
+    position: fixed;
+    top: 30%;
+    left: -400px;
+    padding: 20px;
+    border-radius: 5px;
+    gap: 20px;
+   transition: left 1s ease-in-out;
+}
+input{
+ height: 40px;
+ border-radius: 5px;
+ border: 1px solid gray;
+padding-left: 5px;
+outline-color: #18d80f;
+}
+textarea{
+    width: 270px;
+    height: 100px;
+    border-radius: 5px;
+    border: 1px solid gray;
+   padding-left: 5px;
+   outline-color: #18d80f;
+}
+.orcanmento:hover{
+    background-color: #45a049;
+    font-size: 15px;
+    transition:0,5s ease-in-out ; 
+}        
+form {
+    display: flex;
+  visibility: visible;
+  }
+  .mascara-formulario{
+  visibility: hidden;
+    position: fixed;
+    top: 0;
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(109deg, rgba(10, 12, 16, 0.99) 15%, rgba(10, 12, 16, 0.7) 50%, rgba(10, 12, 16, 0.99) 85%);
+    transition: left 1s ease-in-out;
+  }
+  @media (max-width: 1100px) {
+    p {
+        display: none; 
+    }
+    .caixa-mae {
+        flex-direction: column;
+        justify-content: flex-start;
+        padding: 10px;
+    }
+    .caixa-principal {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+    .mario-luidy {
+        width: 80vw;
+        height: auto;
+    }
+    .inicio {
+        margin: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 14px; 
+    }
+    .inicio img {
+        display: none;
+    }
+    .mascara{
+        height: 100vh;
+        width: 100vw;
+    background:linear-gradient(109deg, rgba(10, 12, 16, 0.99) 15%, rgba(10, 12, 16, 0.7) 50%, rgba(10, 12, 16, 0.99) 85%);
+    position: fixed;
+    top: 0;
+    
+    }
+}
